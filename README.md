@@ -84,7 +84,7 @@ Modern workflow tools like Zapier, Make, and n8n treat LLMs as one connector amo
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/yourname/flowai-studio
+git clone https://github.com/shravani22patil/flowai-studio
 cd flowai-studio
 
 # Frontend
